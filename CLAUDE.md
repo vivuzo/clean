@@ -12,6 +12,13 @@ Tối ưu máy cũ. Android trong `mobile/` (Java), Windows trong `pc/` (PowerSh
 - Thêm câu chữ phải có đủ 13 ngôn ngữ.
 - Không đẩy thay đổi trong `.github/workflows` khi đang phát hành.
 
+## Khi anh Sơn báo lỗi trong đoạn chat
+Anh báo lỗi ngay trong chat của từng ứng dụng, không tự điền bảng việc. Phiên chat nhận lỗi phải:
+1. Đọc bảng việc (tab `BangViec`, địa chỉ ở hồ sơ Project số 15). Việc cùng loại đang "Đang làm" thì nối vào, không sửa song song hai nơi.
+2. Lỗi văng ứng dụng, mất dữ liệu, hoặc anh cần ngay: sửa luôn trong chat, ghi một dòng "Đang làm", xong đổi thành "Xong".
+3. Lỗi khác: ghi một dòng "Agent", "Chờ làm" kèm máy, phiên bản, cách gặp lỗi, rồi báo anh mã việc. Tác vụ hằng ngày sẽ làm.
+4. Trước khi kết thúc: cập nhật hồ sơ Project của ứng dụng, để đoạn chat sau đọc là nắm được.
+
 ## Quyền của agent
 **Tự làm:** sửa lỗi đã tìm ra nguyên nhân trong mã, thêm bài thử, cập nhật tài liệu.
 
