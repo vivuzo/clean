@@ -8,10 +8,10 @@
     "notes": "Chuyển địa chỉ cập nhật sang kho mới của Vivuzo."
   },
   "pc": {
-    "version": "2.1.1",
-    "url": "https://github.com/vivuzo/clean/releases/download/pc-v2.1.1/NheTenhPC.zip",
-    "sha256": "b4310d5ca55f619b4f558be99e1e72a738ab8fdd75d5aa150b64e79e326da0ed",
-    "notes": "Chuyển địa chỉ cập nhật sang kho mới của Vivuzo.",
-    "sig": "q+gAsrlfH+1GfNvlRtpNSBjue6hBPp3K3fZRcPA0ldl/XBJICDSMyqtX8ukQ2P61Lp9hLoBCj2qV4T7VxP67PoxCbQFgYQqzUF/kNzPL4PlG2UzXo3OtuOpih6dOF3OW3pwQoeWrIRUCijeYCqxJNWc7JP37YgaVas7X9mEZ4292VlzGJQ5J/avEW9vQmANTqrqSCx3x3Er/goEfqGkVlMpo+xWaaTZltOnU6tbclP62SLibT9wJk6ERyNlGHbk1xT/hsgvivGm4mLdvNRCFsRC9UACvrYxqgwN5JX/KB5NxzRYu7EE5q20VSBtEWM+UpB2BGbpQq/VwkD0IyNwzHwXCYrKN+7WNo/fvJcJjidzFtlwb7Mwusw/zcr+VtzJdLcidpJLFD+qPG1kHCPPqK/57D7FJsyXkU1YToJxpq86XDLU/9cTXofGk7pijUwRRClabRicpLInLNU78Z2Jv7FUfYlwDjZFdCn0QUf+64hbJMIZqfOaYwOwCCkQeOJvqSl6lSUzbLG4cjXk1cWCLKvR2pxhu6ws20gXUp7sQ+g+kBrcoYCEclL4qA2L6F9S+TIXUnXILysPPL0OsGc93CG2h0a0/OxlqHtqKlqDJIB6EMdj6gWuKprJjR8PCcPMxXgrizr7e0Nwyj4V5AiOWRGXso+nB1VWhoF7H9JUUusk="
+    "version": "2.1.2",
+    "url": "https://github.com/vivuzo/clean/releases/download/pc-v2.1.2/NheTenhPC.zip",
+    "sha256": "b4c0b37b141edc78c819138acefbb72775dcb6342c1a4587b31b155d23f0302d",
+    "notes": "Dọn mô hình AI của LM Studio: chỉ xóa mô hình, giữ lại cuộc trò chuyện và cài đặt.",
+    "sig": "Yq0ouFl2AMvbD0QBAc5rsgSOVIE4w2HpwccJnA3FnkoOntkW0hUoDpUQ+UZnsYhpjbxd8SkNeXrsB2eCquM1ElVlCFFT6hUQai/taQYExJfBpeyUCuKofsIiCFclu01njOl/EV94Ye3GP0R9vn6vNYIFQnwBjqGXarNRjRzYUpWjEQLkrtkWErFk4YoYhqCi1JrTUsttQvX0oWNlzErn2p4a9iq5ucIGERQ9sZdXFwoUPBTwMAYngOTEuf7t/qkj8DPNAlTkDWc6Qf/ejDL78kEJVazjlS3xzfOsiltVMeqeoWDNSAa/u1/CpKpKx1delyru6AwJkE8puoJU3kXXvVfVyAvAtRjrjkLb/Xy0a6UDdPL6co0OjATAwfDkQbKZeTDYv9qsDjBGHnK5pxFB7uUKdL53f0MZsqvuwUrGmFfyHKdoNvjTwm2eBZbQ0/ptKA28IvdBqwrv5dKme6vWc+AgD3jCRotyfG4++Ueu6ZkuCGFgBfwxkaXL7DJPsitIdkYeLTUSotXP+srdUgDwsWc7sXEX6XhcS4md11xiL7iyFmKDLAFcd1vq/caVxj49APlaXCZyU7qVDa0pS5aeVywtmHkJ6Z9rpcCmNxOwIFUl7dU0WMFOeo906PhrvG8uFn057/vlNZ/Z7yMXS4Sulbdx+x38FUvwzGj6Oaoeaso="
   }
 }
