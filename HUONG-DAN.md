@@ -56,12 +56,12 @@ Cả hai lựa chọn đều đổi lại được trong **Cài đặt**.
 | Nhóm | Gồm những gì | Lưu ý |
 |---|---|---|
 | **Tệp rác an toàn** | Tệp tạm, nhật ký, bộ đệm trình duyệt, bộ đệm đồ họa, bộ cài Windows Update cũ | Không mất đăng nhập hay lịch sử trình duyệt |
-| **Tự khởi động cùng Windows** | Ứng dụng tự mở khi bật máy | Chỉ tắt tự khởi động, ứng dụng vẫn còn |
+| **Tự khởi động cùng Windows** | Ứng dụng tự mở khi bật máy | Chỉ tắt tự khởi động, ứng dụng vẫn còn. Không tắt mục của phần mềm diệt virus |
 | **Dữ liệu cần cân nhắc** | Thùng rác, bản Windows cũ, bộ cài đã tải, mô hình AI | Xóa hẳn. Đọc mô tả từng mục trước khi tick |
 | **Hệ thống** | Ngủ đông, thành phần Windows cũ, Edge chạy nền | Đọc bảng bên dưới trước khi tick |
-| **Tác vụ chạy định kỳ** | Tác vụ do ứng dụng khác đặt lịch | Tắt có thể làm ứng dụng đó ngừng tự cập nhật |
+| **Tác vụ chạy định kỳ** | Tác vụ do ứng dụng khác đặt lịch | Tắt có thể làm ứng dụng đó ngừng tự cập nhật. Không tắt mục của phần mềm diệt virus |
 | **Ứng dụng đã cài (gỡ)** | Phần mềm trên máy, kèm lần dùng cuối nếu có | Gỡ hẳn, muốn dùng phải cài lại |
-| **App có sẵn của Windows (gỡ)** | Ứng dụng Microsoft cài sẵn mà nhiều người không dùng | Cài lại được từ Microsoft Store |
+| **App có sẵn của Windows (gỡ)** | Ứng dụng Microsoft cài sẵn mà nhiều người không dùng | Gỡ cho mọi tài khoản trên máy. Cài lại được từ Microsoft Store |
 | **Ứng dụng Store (gỡ)** | Ứng dụng của hãng khác cài từ Microsoft Store | Gỡ cho mọi tài khoản trên máy |
 
 **Các mục cần đọc kỹ**
@@ -71,6 +71,7 @@ Cả hai lựa chọn đều đổi lại được trong **Cài đặt**.
 | **Thùng rác** | Xóa hẳn tệp trong Thùng rác của ổ C. |
 | **Bản Windows cũ** | Không quay lại bản Windows trước được nữa. |
 | **Dọn thành phần Windows cũ** | Có thể mất 10–30 phút. Cắm sạc và không tắt máy giữa chừng. |
+| **Mô hình AI: LM Studio** | Xóa toàn bộ thư mục dữ liệu `.lmstudio`, gồm mô hình đã tải và mọi dữ liệu khác LM Studio lưu tại đó. |
 | **Tắt chế độ ngủ đông** | Giải phóng dung lượng ổ C nhưng mất ngủ đông và khởi động nhanh. |
 
 Khi gỡ ứng dụng, chương trình đang mở có thể bị đóng ngay. Hãy lưu công việc trước.
@@ -148,7 +149,7 @@ Gạt tắt một mục rồi bấm **Áp dụng** là trả về giá trị tr�
 ### 1.6. App tốn RAM
 Trang này liệt kê tối đa 15 ứng dụng dùng nhiều RAM nhất. Phần của Windows được gộp thành một dòng và không đóng được.
 
-Bấm **Đóng** để đóng một ứng dụng. Lệnh này giống bấm dấu X, nên ứng dụng vẫn hỏi lưu nếu có việc dang dở. Ứng dụng không có cửa sổ đang mở thì không có nút **Đóng**.
+Bấm **Đóng** để đóng một ứng dụng. Lệnh này giống bấm dấu X. Phần lớn ứng dụng sẽ hỏi lưu, nhưng bạn nên lưu công việc trước khi đóng. Ứng dụng không có cửa sổ đang mở thì không có nút **Đóng**.
 
 Máy dùng ổ cứng quay (HDD) hoặc có RAM từ 4 GB trở xuống sẽ thấy thêm lời khuyên.
 
@@ -162,6 +163,7 @@ Máy dùng ổ cứng quay (HDD) hoặc có RAM từ 4 GB trở xuống sẽ th�
 ### 1.8. Hoàn tác
 - **Tăng tốc và riêng tư:** bấm **Bật lại … mục** để trả lại toàn bộ thiết lập đã đổi.
 - **Từng lần dọn:** bấm **Bật lại … mục** ở dòng "Lần dọn …" để khôi phục mục khởi động, tác vụ và cài đặt hệ thống đã tắt trong lần đó.
+- **Khởi động:** ứng dụng đã tắt ở trang **Khởi động** thì bật lại ngay tại trang đó.
 - **Điểm khôi phục:** bấm **Tạo ngay** trước khi thay đổi nhiều. Nếu chưa tạo được, trong cửa sổ Windows vừa mở, hãy bật Bảo vệ hệ thống cho ổ C rồi thử lại.
 
 ### 1.9. Cập nhật
@@ -203,7 +205,7 @@ Bản cập nhật chỉ được cài khi đúng chữ ký của nhà phát tri
 1. Mở **Tối ưu**. Vị trí nút tùy giao diện:
    - **Phiếu khám**, **Đồng hồ xe**: thanh nút ở cuối màn hình.
    - **Chữ to**: nút **Làm máy nhẹ hơn**.
-   - **Trò chuyện**: nút **Ừ, bắt đầu**.
+   - **Trò chuyện**: nút **Ừ, bắt đầu** (không hiện khi máy không có việc nên làm).
    - **Khối màu**: ô màu cam đầu tiên.
 2. Xem danh sách. Mục đã tick là an toàn, có thể bỏ tick mục bạn đang dùng.
 3. Bấm **Làm từng bước**.
@@ -215,11 +217,11 @@ Bản cập nhật chỉ được cài khi đúng chữ ký của nhà phát tri
 | **Hệ thống** | Giảm hiệu ứng chuyển cảnh để mở ứng dụng nhanh hơn |
 | **Rác của hãng** | Ứng dụng cài sẵn an toàn để tắt, đã tick sẵn |
 | **Ít dùng** | Ứng dụng từ 14 ngày chưa mở, do bạn tự quyết định |
-| **Cân nhắc** | Chỉ tắt nếu bạn không dùng, ví dụ trình duyệt hoặc kho ứng dụng của hãng |
+| **Cân nhắc** | Chỉ tắt nếu bạn không dùng, ví dụ trình duyệt hoặc kho ứng dụng của hãng. Giữ đám mây của hãng nếu đang dùng để sao lưu |
 
 Tắt hoặc hạn chế không xóa dữ liệu. Riêng nút **Gỡ** ở nhóm **Ít dùng** sẽ gỡ hẳn ứng dụng và dữ liệu của ứng dụng đó trên máy.
 
-Nên giữ nguyên ứng dụng ngân hàng, ví điện tử, xác thực và VPN. Nếu các ứng dụng này lâu chưa mở, danh sách sẽ ghi "App bảo mật, nên giữ".
+Nên giữ nguyên ứng dụng ngân hàng, ví điện tử, xác thực và VPN. Vivuzo Clean nhận ra một số ứng dụng loại này và ghi "App bảo mật, nên giữ", nhưng không nhận ra hết. Không thấy ghi chú không có nghĩa là nên gỡ. Gỡ ứng dụng xác thực có thể làm mất mã đăng nhập.
 
 ### 2.4. Tìm ứng dụng lâu không dùng
 1. Vào **Cài đặt > Tìm app lâu không dùng**, bấm **Mở Cài đặt**.
@@ -246,7 +248,7 @@ Vào **Cài đặt > Giao diện**, bấm **Chế độ: …** và chọn **Tự
 
 ### 2.6. Dùng chế độ Tự động
 - **Tối ưu:** tick mục cần xử lý, bấm **Áp dụng** và xác nhận.
-- **Cài đặt > Công cụ:**
+- **Cài đặt > Công cụ** (hai công cụ cuối chạy ngay khi bấm, không hỏi lại):
   - **App nào đang tốn RAM?** Xem dung lượng từng ứng dụng. Chạm vào một ứng dụng để mở trang quản lý.
   - **Dừng app chạy nền:** giải phóng RAM. Một số ứng dụng có thể tự chạy lại sau đó.
   - **Dọn bộ nhớ đệm:** xóa tệp đệm, không xóa tài khoản hay dữ liệu cá nhân.
@@ -254,6 +256,8 @@ Vào **Cài đặt > Giao diện**, bấm **Chế độ: …** và chọn **Tự
 Ở chế độ Có hướng dẫn, muốn dọn bộ nhớ đệm thì vào từng ứng dụng nặng, chọn **Bộ nhớ**, bấm **Xóa bộ nhớ đệm**.
 
 ### 2.7. Hoàn tác
+Ở giao diện **Chữ to**, nút **Hoàn tác** tên là **Bật lại như cũ**.
+
 - **Thay đổi do chế độ Tự động:** mở **Hoàn tác**, bấm **Hoàn tác** ở từng mục hoặc **Hoàn tác tất cả**. Shizuku phải đang chạy.
 - **Ứng dụng bạn tự tắt theo hướng dẫn:** vào **Cài đặt > Ứng dụng** của máy, chọn ứng dụng, bấm **Bật**. Với ứng dụng đã hạn chế, vào mục **Pin** của ứng dụng đó và bỏ hạn chế.
 - **Hiệu ứng tự chỉnh:** trong **Tùy chọn nhà phát triển**, đặt lại 3 mục tỷ lệ hoạt ảnh về **1x**.
@@ -261,7 +265,7 @@ Vào **Cài đặt > Giao diện**, bấm **Chế độ: …** và chọn **Tự
 ### 2.8. Cập nhật
 Vào **Cài đặt > Cập nhật và báo lỗi**, bấm **Kiểm tra bản mới**. Có bản mới thì trang chủ hiện nút **Cập nhật ngay**. Lần đầu cập nhật, Android yêu cầu bật **Cho phép từ nguồn này** cho Nhẹ Tênh.
 
-Khi bật **Tự cập nhật**, ứng dụng tải sẵn bản mới lúc có Wi-Fi không giới hạn dung lượng. Không cần gỡ bản cũ trước khi cập nhật.
+Khi bật **Tự cập nhật**, ứng dụng tải sẵn bản mới lúc có Wi-Fi không giới hạn dung lượng. Từ Android 12, bản mới có thể tự cài khi bạn rời ứng dụng. Không cần gỡ bản cũ trước khi cập nhật.
 
 ### 2.9. Gỡ Vivuzo Clean
 1. Vào **Hoàn tác** và trả lại các thay đổi không muốn giữ. **Làm bước này trước**, vì danh sách hoàn tác bị xóa cùng ứng dụng.
@@ -272,7 +276,7 @@ Khi bật **Tự cập nhật**, ứng dụng tải sẵn bản mới lúc có W
 ## Phần 3. Câu hỏi thường gặp
 
 **Quét có làm thay đổi máy không?**
-Không. Máy chỉ thay đổi khi bạn đã tick, bấm nút thực hiện và xác nhận.
+Không. Dọn máy và tối ưu chỉ thực hiện những mục bạn đã tick. Riêng **Dừng app chạy nền** và **Dọn bộ nhớ đệm** trên Android chạy ngay khi bấm.
 
 **Dọn xong, dung lượng tăng ít hơn dự kiến?**
 Một số tệp đang được sử dụng nên chưa xóa được. Khởi động lại máy, quét và dọn lại.

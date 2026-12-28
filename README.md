@@ -37,8 +37,8 @@ Cả hai bản có 13 ngôn ngữ và 5 giao diện: Phiếu khám, Chữ to, Đ
 Các bước chi tiết và cách xử lý khi gặp trục trặc có trong [Hướng dẫn sử dụng](HUONG-DAN.md).
 
 ## An toàn
-- **Quét chỉ để xem.** Ứng dụng chỉ xử lý những mục bạn đã tick và xác nhận.
-- **Có danh sách bảo vệ** cho thành phần hệ thống, trình điều khiển, phần mềm diệt virus phổ biến, ứng dụng gọi điện, nhắn tin và bàn phím.
+- **Quét chỉ để xem.** Khi dọn và tối ưu, ứng dụng chỉ xử lý những mục bạn đã tick. Riêng hai công cụ **Dừng app chạy nền** và **Dọn bộ nhớ đệm** trên Android chạy ngay khi bấm.
+- **Có danh sách bảo vệ.** Bản PC không đề xuất gỡ trình điều khiển và phần mềm diệt virus phổ biến. Bản Mobile không đề xuất tắt thành phần lõi của Android, ứng dụng gọi điện, tin nhắn SMS mặc định và bàn phím đang dùng.
 - **Không phải việc nào cũng hoàn tác được:**
 
 | Hoàn tác được | Không hoàn tác được |
@@ -52,7 +52,7 @@ Lần mở đầu, ứng dụng hỏi bạn có đồng ý tự gửi báo lỗi
 - **Có gửi:** nội dung lỗi, vị trí lỗi trong mã, đời máy (bản Mobile), phiên bản hệ điều hành và ứng dụng.
 - **Không gửi:** danh sách ứng dụng, tài khoản, tên máy, tên người dùng, đường dẫn tệp, vị trí.
 
-Ứng dụng kết nối GitHub để kiểm tra bản mới. Có thể tắt tự cập nhật trong **Cài đặt**.
+Ứng dụng kết nối GitHub để kiểm tra bản mới. Có thể tắt tự cập nhật trong **Cài đặt**. Khi tắt, bản PC không kiểm tra nữa; bản Mobile vẫn kiểm tra nhưng không tự tải hay cài.
 
 ## Nhà phát triển
 Vivuzo Clean do **Đặng Ngọc Sơn**, nhà phát triển cá nhân tại Việt Nam, xây dựng. Liên hệ: sondn3105@gmail.com. Đây là dự án cá nhân, không thuộc hãng điện thoại, Microsoft hay công ty nào.
