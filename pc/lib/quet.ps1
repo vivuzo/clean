@@ -48,9 +48,10 @@ if ($th -ge 5MB) { Row "X" "XOA_THUMBCACHE" "RAC AN TOAN" (L "f_thumb") (MB $th)
 
 Step ("3/6 " + (L "q3"))
 $review = New-Object System.Collections.ArrayList
-foreach ($c in (Get-ChildItem "$env:USERPROFILE\.cache" -Directory -Force)) { [void]$review.Add(@($c.FullName, (L "f_cache" $c.Name), (L "d_slow"))) }
+foreach ($c in (Get-ChildItem "$env:USERPROFILE\.cache" -Directory -Force | Where-Object { $_.Name -ne "lm-studio" })) { [void]$review.Add(@($c.FullName, (L "f_cache" $c.Name), (L "d_slow"))) }
 [void]$review.Add(@("$env:USERPROFILE\.gradle\caches", (L "f_cache" "Gradle"), (L "d_slow")))
-[void]$review.Add(@("$env:USERPROFILE\.lmstudio", (L "f_ai" "LM Studio"), (L "d_ai")))
+# LM Studio để cuộc trò chuyện và cài đặt cạnh thư mục models, nên chỉ dọn bên trong models. Bản cũ dùng .cache\lm-studio
+foreach ($d in ".lmstudio", ".cache\lm-studio") { [void]$review.Add(@("$env:USERPROFILE\$d\models", (L "f_ai" "LM Studio"), (L "d_ai"), "XOA_NOI_DUNG")) }
 [void]$review.Add(@("$env:USERPROFILE\.android\cache", (L "f_cache" "Android SDK"), (L "d_re")))
 foreach ($b in @("$env:LOCALAPPDATA\Google\Chrome\User Data", "$env:LOCALAPPDATA\Microsoft\Edge\User Data", "$env:LOCALAPPDATA\CocCoc\Browser\User Data")) {
   [void]$review.Add(@((Join-Path $b "OptGuideOnDeviceModel"), (L "f_ai" (Split-Path (Split-Path $b) -Leaf)), (L "d_auto")))
@@ -66,7 +67,7 @@ if ($rac -ge 1MB) { Row "" "THUNG_RAC" "CAN XEM" (L "f_bin") (MB $rac) (L "d_bin
 if (Test-Path "C:\Windows.old") { Row "" "WINDOWS_CU" "CAN XEM" (L "f_old") (MB (DirSize "C:\Windows.old")) (L "d_old") "cleanmgr" "" }
 foreach ($r in $review) {
   $sz = DirSize $r[0]
-  if ($sz -ge 20MB) { Row "" "XOA_THU_MUC" "CAN XEM" $r[1] (MB $sz) $r[2] $r[0] "" }
+  if ($sz -ge 20MB) { Row "" $(if ($r[3]) { $r[3] } else { "XOA_THU_MUC" }) "CAN XEM" $r[1] (MB $sz) $r[2] $r[0] "" }
 }
 
 Step ("4/6 " + (L "q4"))
