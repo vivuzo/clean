@@ -1,6 +1,6 @@
 # Hướng dẫn sử dụng Vivuzo Clean
 
-Áp dụng cho bản PC 2.1.1 và bản Mobile 0.4.1. Trong ứng dụng, tên hiển thị hiện vẫn là "Nhẹ Tênh".
+Áp dụng cho bản PC từ 2.1.1 và bản Mobile từ 0.4.1. Trong ứng dụng, tên hiển thị hiện vẫn là "Nhẹ Tênh".
 
 **Mục lục**
 - [Trước khi bắt đầu](#trước-khi-bắt-đầu)
