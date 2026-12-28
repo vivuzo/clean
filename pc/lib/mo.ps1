@@ -20,6 +20,13 @@ if ($GoBo) {
   Remove-Item $Dich -Recurse -Force -ErrorAction SilentlyContinue
   exit 0
 }
+function DatTen {
+  Remove-Item $TatCu -Force -ErrorAction SilentlyContinue
+  $sh = New-Object -ComObject WScript.Shell
+  foreach ($t in $Tat) { $l = $sh.CreateShortcut($t); $l.TargetPath = Join-Path $Dich "Nhe Tenh PC.bat"; $l.WorkingDirectory = $Dich; $l.IconLocation = Join-Path $Dich "icon.ico"; $l.WindowStyle = 7; $l.Save() }
+  if (-not (Test-Path $Reg)) { New-Item $Reg -Force | Out-Null }
+  @{ DisplayName = "Vivuzo Clean PC"; Publisher = "Đặng Ngọc Sơn"; DisplayIcon = "$Dich\icon.ico"; InstallLocation = $Dich; URLInfoAbout = "https://github.com/vivuzo/clean"; UninstallString = "`"$PS`" -NoProfile -ExecutionPolicy Bypass -File `"$Dich\lib\mo.ps1`" -GoBo" }.GetEnumerator() | ForEach-Object { Set-ItemProperty $Reg -Name $_.Key -Value $_.Value }
+}
 $ver = (Get-Content (Join-Path $Nguon "VERSION") -TotalCount 1).Trim()
 if ($Nguon -ne $Dich) {
   $cu = if (Test-Path (Join-Path $Dich "VERSION")) { [version](Get-Content (Join-Path $Dich "VERSION") -TotalCount 1).Trim() } else { [version]"0.0" }
@@ -29,12 +36,10 @@ if ($Nguon -ne $Dich) {
     Copy-Item (Join-Path $Nguon "lib\*") (Join-Path $Dich "lib") -Force
     Get-ChildItem $Dich -Recurse -File | Unblock-File
   }
-  Remove-Item $TatCu -Force -ErrorAction SilentlyContinue
-  $sh = New-Object -ComObject WScript.Shell
-  foreach ($t in $Tat) { $l = $sh.CreateShortcut($t); $l.TargetPath = Join-Path $Dich "Nhe Tenh PC.bat"; $l.WorkingDirectory = $Dich; $l.IconLocation = Join-Path $Dich "icon.ico"; $l.WindowStyle = 7; $l.Save() }
-  if (-not (Test-Path $Reg)) { New-Item $Reg -Force | Out-Null }
-  @{ DisplayName = "Vivuzo Clean PC"; Publisher = "Đặng Ngọc Sơn"; DisplayIcon = "$Dich\icon.ico"; InstallLocation = $Dich; URLInfoAbout = "https://github.com/vivuzo/clean"; UninstallString = "`"$PS`" -NoProfile -ExecutionPolicy Bypass -File `"$Dich\lib\mo.ps1`" -GoBo" }.GetEnumerator() | ForEach-Object { Set-ItemProperty $Reg -Name $_.Key -Value $_.Value }
+  DatTen
 }
+# Máy cập nhật ngay trong ứng dụng không qua bước cài: còn lối tắt tên cũ thì đổi sang tên mới ở lần mở sau
+if ($Nguon -eq $Dich -and (@($TatCu | Where-Object { Test-Path $_ }).Count -gt 0)) { try { DatTen } catch { Write-Host $_.Exception.Message } }
 $dang = (Get-Content (Join-Path $Dich "VERSION") -TotalCount 1).Trim()
 Set-ItemProperty $Reg -Name DisplayVersion -Value $dang -ErrorAction SilentlyContinue
 if ($ChiCai) { exit 0 }
