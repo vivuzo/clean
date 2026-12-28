@@ -1,11 +1,11 @@
 {
   "logUrl": "https://script.google.com/macros/s/AKfycbxE-2qDVas6eu8iHTlyFi0ml-pt7n71eAmn0CQh4GcvZh9jgRSWpcyicfT5fb5f5EBoyg/exec",
   "mobile": {
-    "version": "0.4.1",
-    "code": 401,
-    "url": "https://github.com/vivuzo/clean/releases/download/mobile-v0.4.1/NheTenh.apk",
-    "sha256": "e31b652bad33876c8d66c137fde805011ab6492f8bec3983dae635656aa504b7",
-    "notes": "Chuyển địa chỉ cập nhật sang kho mới của Vivuzo."
+    "version": "0.4.2",
+    "code": 402,
+    "url": "https://github.com/vivuzo/clean/releases/download/mobile-v0.4.2/NheTenh.apk",
+    "sha256": "1c9c24b11f47291db56af097fd376b0e4d9cc0a61b1cc47de0a60c34ccb5d1c2",
+    "notes": "Ứng dụng đổi tên thành Vivuzo Clean, có biểu tượng mới.\nChuyển địa chỉ cập nhật sang kho mới của Vivuzo."
   },
   "pc": {
     "version": "2.1.2",
