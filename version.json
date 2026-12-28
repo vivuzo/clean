@@ -8,10 +8,10 @@
     "notes": "Ứng dụng đổi tên thành Vivuzo Clean, có biểu tượng mới.\nChuyển địa chỉ cập nhật sang kho mới của Vivuzo."
   },
   "pc": {
-    "version": "2.1.2",
-    "url": "https://github.com/vivuzo/clean/releases/download/pc-v2.1.2/NheTenhPC.zip",
-    "sha256": "b4c0b37b141edc78c819138acefbb72775dcb6342c1a4587b31b155d23f0302d",
-    "notes": "Dọn mô hình AI của LM Studio: chỉ xóa mô hình, giữ lại cuộc trò chuyện và cài đặt.",
-    "sig": "Yq0ouFl2AMvbD0QBAc5rsgSOVIE4w2HpwccJnA3FnkoOntkW0hUoDpUQ+UZnsYhpjbxd8SkNeXrsB2eCquM1ElVlCFFT6hUQai/taQYExJfBpeyUCuKofsIiCFclu01njOl/EV94Ye3GP0R9vn6vNYIFQnwBjqGXarNRjRzYUpWjEQLkrtkWErFk4YoYhqCi1JrTUsttQvX0oWNlzErn2p4a9iq5ucIGERQ9sZdXFwoUPBTwMAYngOTEuf7t/qkj8DPNAlTkDWc6Qf/ejDL78kEJVazjlS3xzfOsiltVMeqeoWDNSAa/u1/CpKpKx1delyru6AwJkE8puoJU3kXXvVfVyAvAtRjrjkLb/Xy0a6UDdPL6co0OjATAwfDkQbKZeTDYv9qsDjBGHnK5pxFB7uUKdL53f0MZsqvuwUrGmFfyHKdoNvjTwm2eBZbQ0/ptKA28IvdBqwrv5dKme6vWc+AgD3jCRotyfG4++Ueu6ZkuCGFgBfwxkaXL7DJPsitIdkYeLTUSotXP+srdUgDwsWc7sXEX6XhcS4md11xiL7iyFmKDLAFcd1vq/caVxj49APlaXCZyU7qVDa0pS5aeVywtmHkJ6Z9rpcCmNxOwIFUl7dU0WMFOeo906PhrvG8uFn057/vlNZ/Z7yMXS4Sulbdx+x38FUvwzGj6Oaoeaso="
+    "version": "2.1.3",
+    "url": "https://github.com/vivuzo/clean/releases/download/pc-v2.1.3/NheTenhPC.zip",
+    "sha256": "9b3e37b87d60d01a889b8eff7dffa92823881b2dcfcc06e32069149f2e227875",
+    "notes": "Ứng dụng đổi tên thành Vivuzo Clean, có biểu tượng mới.",
+    "sig": "V1+1tiP7egLukPB2PbQRhrsHKXXz2B3GnTw1yznJ08RYjzkrOGcAN/W2HbviYj24EykBbptSVDFVqR47fPpePHaFxtA3nPEPJPMtF1809fZXFNXzyCaTx69is11KRsVrSJZg0s3kBiZOFxZyoRAqQ+YALQ84HjLePUgwK873KIYIFSjtT8XVWlI0RxYcXu5H2VyfG8PTZAFvwtyppzEfKXTihKAsc3QqtzsZsvd+Iu/bUfPugugAkK1ZRpbrw3B/v/CQMEsClEr21wNKtVA/co+iJ+WmcsD3aHHmCBhAPf1pJZXPfM/T69MxlXH6r0MOtPiAd+XYkzvECDbwaZKd8cZAqi6owe0PRhQx7gZBUluJh9VhIPBbz7ntWIpSh0VXpqMdyR5aqnsaLAraQOxI/+0VssMWuGxrTTOqlHAXK6939+nKXqdFTkCJ6e7QiuNkORoC41a0H7HhI6AwgiKwx5FKJVVbCl64jBA6uArl19k+Z9eZx+wTxs9ipevo1uYzqs5j2TydpLGIWj0616SUIOIJnltuF3mqleESHkqeOOeQEj5OLZq2fVuMkuAjgUw6JSu47X61gC3KeIExp71Kr8FdmqB5I0x4G9ATpPMCVjuz3ng+2xjf+VV7gStd4S98NQ9HUPK8Y4rgtoPg6eNU5BsNcXeH02oSwlhtsoyg2TI="
   }
 }
