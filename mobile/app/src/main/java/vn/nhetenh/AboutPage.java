@@ -47,9 +47,9 @@ public class AboutPage extends ScrollView implements Page {
         root.addView(c);
 
         c = card(L.s("dev"));
-        body(c, "Đặng Ngọc Sơn · sondn3105@gmail.com");
+        body(c, "Vivuzo Team · support@vivuzo.com");
         body(c, L.s("dev_d"));
-        c.addView(Ui.button(a, L.s("mail"), v -> web("mailto:sondn3105@gmail.com?subject=" + Uri.encode("Vivuzo Clean Mobile " + BuildConfig.VERSION_NAME))));
+        c.addView(Ui.button(a, L.s("mail"), v -> web("mailto:support@vivuzo.com?subject=" + Uri.encode("Vivuzo Clean Mobile " + BuildConfig.VERSION_NAME))));
         c.addView(Ui.button(a, L.s("site"), v -> web(HOME)));
         c.addView(Ui.button(a, L.s("issues"), v -> web(HOME + "/issues")));
 
@@ -74,6 +74,6 @@ public class AboutPage extends ScrollView implements Page {
 
     private void web(String u) {
         try { a.startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(u)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)); }
-        catch (Exception e) { Toast.makeText(a, u.startsWith("mailto:") ? "sondn3105@gmail.com" : u, Toast.LENGTH_LONG).show(); }
+        catch (Exception e) { Toast.makeText(a, u.startsWith("mailto:") ? "support@vivuzo.com" : u, Toast.LENGTH_LONG).show(); }
     }
 }

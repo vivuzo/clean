@@ -26,7 +26,7 @@ function DatTen {
   # Chỉ bỏ lối tắt tên cũ khi đã có đủ lối tắt mới, để máy không bị mất cả hai
   if (@($Tat | Where-Object { -not (Test-Path $_) }).Count -eq 0) { Remove-Item $TatCu -Force -ErrorAction SilentlyContinue }
   if (-not (Test-Path $Reg)) { New-Item $Reg -Force | Out-Null }
-  @{ DisplayName = "Vivuzo Clean PC"; Publisher = "Đặng Ngọc Sơn"; DisplayIcon = "$Dich\icon.ico"; InstallLocation = $Dich; URLInfoAbout = "https://github.com/vivuzo/clean"; UninstallString = "`"$PS`" -NoProfile -ExecutionPolicy Bypass -File `"$Dich\lib\mo.ps1`" -GoBo" }.GetEnumerator() | ForEach-Object { Set-ItemProperty $Reg -Name $_.Key -Value $_.Value }
+  @{ DisplayName = "Vivuzo Clean PC"; Publisher = "Vivuzo Team"; DisplayIcon = "$Dich\icon.ico"; InstallLocation = $Dich; URLInfoAbout = "https://github.com/vivuzo/clean"; UninstallString = "`"$PS`" -NoProfile -ExecutionPolicy Bypass -File `"$Dich\lib\mo.ps1`" -GoBo" }.GetEnumerator() | ForEach-Object { Set-ItemProperty $Reg -Name $_.Key -Value $_.Value }
 }
 $ver = (Get-Content (Join-Path $Nguon "VERSION") -TotalCount 1).Trim()
 if ($Nguon -ne $Dich) {

@@ -175,7 +175,7 @@ function Home-Xaml {
       "<UniformGrid Columns=""2"">" + (& $o "bTangToc" (L "tw") (L "tw_m") "0,0,8,0") + (& $o "bRam" (L "ram_top") (L "ram_m") "8,0,0,0") + "</UniformGrid>"
     }
   }
-  "<StackPanel>$moi$body<Button Name=""bGioiThieu"" Style=""{DynamicResource Nut}"" Background=""Transparent"" BorderBrush=""Transparent"" HorizontalAlignment=""Center"" Margin=""0,16,0,0"" MinHeight=""40"" FontWeight=""Normal"" Foreground=""$($k.phu)"" FontSize=""$(Co 14)"" Content=""$(X ((L "by" "Đặng Ngọc Sơn") + " · " + (L "about")))""/></StackPanel>"
+  "<StackPanel>$moi$body<Button Name=""bGioiThieu"" Style=""{DynamicResource Nut}"" Background=""Transparent"" BorderBrush=""Transparent"" HorizontalAlignment=""Center"" Margin=""0,16,0,0"" MinHeight=""40"" FontWeight=""Normal"" Foreground=""$($k.phu)"" FontSize=""$(Co 14)"" Content=""$(X ((L "by" "Vivuzo Team") + " · " + (L "about")))""/></StackPanel>"
 }
 
 # Khung danh sách dùng chung. kieu Tich = chọn thứ để xử lý (dọn), Gat = bật tắt trạng thái (tăng tốc, khởi động)
@@ -278,7 +278,7 @@ function About-Xaml {
   $d = { param($t) Txt $t 16 $k.phu -le "0,4,0,0" }
   "<StackPanel>" +
   (The ("<StackPanel Orientation=""Horizontal""><Image Name=""logo"" Width=""72"" Height=""72"" Margin=""0,0,20,0""/><StackPanel VerticalAlignment=""Center"">" + (Txt "Vivuzo Clean PC" 28 -Dam) + (Txt (L "version" $Version) 16 $k.phu) + "</StackPanel></StackPanel>")) +
-  (The ((Txt (L "dev") 18 -Dam) + (& $d "Đặng Ngọc Sơn · sondn3105@gmail.com") + (& $d (L "dev_d")) + "<WrapPanel Margin=""0,12,0,0"">" + (Nut "bEmail" (L "mail") -le "0,0,8,8") + (Nut "bTrang" (L "site") -le "0,0,8,8") + (Nut "bGopY" (L "issues") -le "0,0,8,8") + "</WrapPanel>")) +
+  (The ((Txt (L "dev") 18 -Dam) + (& $d "Vivuzo Team · support@vivuzo.com") + (& $d (L "dev_d")) + "<WrapPanel Margin=""0,12,0,0"">" + (Nut "bEmail" (L "mail") -le "0,0,8,8") + (Nut "bTrang" (L "site") -le "0,0,8,8") + (Nut "bGopY" (L "issues") -le "0,0,8,8") + "</WrapPanel>")) +
   (The ((Txt (L "source_d" "github.com/vivuzo/clean") 16 -Dam) + (& $d (L "sign_d")))) +
   (The ((Txt (L "admin") 18 -Dam) + (& $d (L "admin_d")) + (& $d (L "net_d")))) + "</StackPanel>"
 }
@@ -475,7 +475,7 @@ function Show-Trang([string]$t, [string]$chu = "") {
     }
     "about" {
       if ($Logo) { (El "logo").Source = $Logo }
-      On "bEmail" { Start-Process explorer.exe "mailto:sondn3105@gmail.com" }
+      On "bEmail" { Start-Process explorer.exe "mailto:support@vivuzo.com" }
       On "bTrang" { Start-Process explorer.exe "https://github.com/vivuzo/clean" }
       On "bGopY" { Start-Process explorer.exe "https://github.com/vivuzo/clean/issues" }
     }
