@@ -6,7 +6,7 @@ $ProgressPreference = "SilentlyContinue"
 $Root = Split-Path -Parent $PSScriptRoot
 $Data = Join-Path $Root "du-lieu"
 New-Item -ItemType Directory -Force -Path $Data, (Join-Path $Data "loi") | Out-Null
-$Repo = "future-edu-vn/nhe-tenh"
+$Repo = "vivuzo/clean"
 $StateFile = Join-Path $Data "ban-moi.json"
 $Zip = Join-Path $Data "ban-moi.zip"
 $cfgFile = Join-Path $Data "cai-dat.json"

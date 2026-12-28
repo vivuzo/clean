@@ -279,7 +279,7 @@ function About-Xaml {
   "<StackPanel>" +
   (The ("<StackPanel Orientation=""Horizontal""><Image Name=""logo"" Width=""72"" Height=""72"" Margin=""0,0,20,0""/><StackPanel VerticalAlignment=""Center"">" + (Txt "Nhẹ Tênh PC" 28 -Dam) + (Txt (L "version" $Version) 16 $k.phu) + "</StackPanel></StackPanel>")) +
   (The ((Txt (L "dev") 18 -Dam) + (& $d "Đặng Ngọc Sơn · sondn3105@gmail.com") + (& $d (L "dev_d")) + "<WrapPanel Margin=""0,12,0,0"">" + (Nut "bEmail" (L "mail") -le "0,0,8,8") + (Nut "bTrang" (L "site") -le "0,0,8,8") + (Nut "bGopY" (L "issues") -le "0,0,8,8") + "</WrapPanel>")) +
-  (The ((Txt (L "source_d" "github.com/future-edu-vn/nhe-tenh") 16 -Dam) + (& $d (L "sign_d")))) +
+  (The ((Txt (L "source_d" "github.com/vivuzo/clean") 16 -Dam) + (& $d (L "sign_d")))) +
   (The ((Txt (L "admin") 18 -Dam) + (& $d (L "admin_d")) + (& $d (L "net_d")))) + "</StackPanel>"
 }
 function Undo-List {
@@ -476,8 +476,8 @@ function Show-Trang([string]$t, [string]$chu = "") {
     "about" {
       if ($Logo) { (El "logo").Source = $Logo }
       On "bEmail" { Start-Process explorer.exe "mailto:sondn3105@gmail.com" }
-      On "bTrang" { Start-Process explorer.exe "https://github.com/future-edu-vn/nhe-tenh" }
-      On "bGopY" { Start-Process explorer.exe "https://github.com/future-edu-vn/nhe-tenh/issues" }
+      On "bTrang" { Start-Process explorer.exe "https://github.com/vivuzo/clean" }
+      On "bGopY" { Start-Process explorer.exe "https://github.com/vivuzo/clean/issues" }
     }
     "undo" { On "bDiem" { Start-Viec (L "rp_busy") "chinh.ps1" "-Viec DiemKhoiPhuc" { Show-DiemKhoiPhuc } }; On "bTraHet" { Start-Viec (L "undoing") "chinh.ps1" "-Viec TraHet" { Show-KetQua "undo" } }; for ($i = 0; $i -lt $script:Undo.Count; $i++) { $f = $script:Undo[$i].File; On "bUndo$i" { Start-Viec (L "undoing") "hoan-tac.ps1" "-File `"$f`"" { Show-Trang "undo" } }.GetNewClosure() } }
   }
