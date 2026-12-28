@@ -1,6 +1,6 @@
 # Hướng dẫn sử dụng Vivuzo Clean
 
-Áp dụng cho bản PC từ 2.1.1 và bản Mobile từ 0.4.1.
+Áp dụng cho bản PC từ 2.1.3 và bản Mobile từ 0.4.2.
 
 **Mục lục**
 - [Trước khi bắt đầu](#trước-khi-bắt-đầu)

@@ -21,9 +21,10 @@ if ($GoBo) {
   exit 0
 }
 function DatTen {
-  Remove-Item $TatCu -Force -ErrorAction SilentlyContinue
   $sh = New-Object -ComObject WScript.Shell
   foreach ($t in $Tat) { $l = $sh.CreateShortcut($t); $l.TargetPath = Join-Path $Dich "Nhe Tenh PC.bat"; $l.WorkingDirectory = $Dich; $l.IconLocation = Join-Path $Dich "icon.ico"; $l.WindowStyle = 7; $l.Save() }
+  # Chỉ bỏ lối tắt tên cũ khi đã có đủ lối tắt mới, để máy không bị mất cả hai
+  if (@($Tat | Where-Object { -not (Test-Path $_) }).Count -eq 0) { Remove-Item $TatCu -Force -ErrorAction SilentlyContinue }
   if (-not (Test-Path $Reg)) { New-Item $Reg -Force | Out-Null }
   @{ DisplayName = "Vivuzo Clean PC"; Publisher = "Đặng Ngọc Sơn"; DisplayIcon = "$Dich\icon.ico"; InstallLocation = $Dich; URLInfoAbout = "https://github.com/vivuzo/clean"; UninstallString = "`"$PS`" -NoProfile -ExecutionPolicy Bypass -File `"$Dich\lib\mo.ps1`" -GoBo" }.GetEnumerator() | ForEach-Object { Set-ItemProperty $Reg -Name $_.Key -Value $_.Value }
 }
