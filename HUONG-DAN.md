@@ -1,6 +1,6 @@
 # Hướng dẫn sử dụng Vivuzo Clean
 
-Áp dụng cho bản PC 2.1.1 và bản Mobile 0.4.1.
+Áp dụng cho bản PC từ 2.1.1 và bản Mobile từ 0.4.1.
 
 **Mục lục**
 - [Trước khi bắt đầu](#trước-khi-bắt-đầu)
@@ -71,7 +71,7 @@ Cả hai lựa chọn đều đổi lại được trong **Cài đặt**.
 | **Thùng rác** | Xóa hẳn tệp trong Thùng rác của ổ C. |
 | **Bản Windows cũ** | Không quay lại bản Windows trước được nữa. |
 | **Dọn thành phần Windows cũ** | Có thể mất 10–30 phút. Cắm sạc và không tắt máy giữa chừng. |
-| **Mô hình AI: LM Studio** | Xóa toàn bộ thư mục dữ liệu `.lmstudio`, gồm mô hình đã tải và mọi dữ liệu khác LM Studio lưu tại đó. |
+| **Mô hình AI: LM Studio** | Từ bản 2.1.2, chỉ xóa mô hình đã tải. Bản 2.1.1 trở về trước xóa cả cuộc trò chuyện và cài đặt của LM Studio, nên hãy cập nhật trước khi dọn mục này. |
 | **Tắt chế độ ngủ đông** | Giải phóng dung lượng ổ C nhưng mất ngủ đông và khởi động nhanh. |
 
 Khi gỡ ứng dụng, chương trình đang mở có thể bị đóng ngay. Hãy lưu công việc trước.

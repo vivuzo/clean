@@ -23,3 +23,25 @@ Can (-not $acl) "nguoi dung thuong khong sua duoc ma"
 powershell -NoProfile -ExecutionPolicy Bypass -File "$d\lib\mo.ps1" -GoBo
 Start-Sleep 2
 Can (-not (Test-Path $d)) "go cai dat sach"
+
+# LM Studio: chỉ mất mô hình, còn nguyên cuộc trò chuyện. Chạy trên bản chép riêng để không lẫn kết quả với bước quét sau
+$b = Join-Path $env:TEMP "thu-lm"; Copy-Item "$PSScriptRoot\..\pc" $b -Recurse
+function Tep25MB([string]$f) { New-Item -ItemType Directory -Force (Split-Path $f) | Out-Null; $s = [IO.File]::Create($f); $s.SetLength(25MB); $s.Close() }
+$nha = "$env:USERPROFILE\.lmstudio", "$env:USERPROFILE\.cache\lm-studio"
+foreach ($n in $nha) { Tep25MB "$n\models\hang\mau\mau.gguf"; New-Item -ItemType Directory -Force "$n\conversations" | Out-Null; [IO.File]::WriteAllText("$n\conversations\1.json", "{}") }
+Tep25MB "$env:USERPROFILE\.cache\thu-khac\a.bin"
+powershell -NoProfile -ExecutionPolicy Bypass -File "$b\lib\quet.ps1" | Out-Null
+$csv = (Get-ChildItem "$b\ketqua" -Recurse -Filter danh-sach-duyet.csv | Select-Object -First 1).FullName
+$ds = @(Import-Csv $csv -Encoding UTF8)
+$lm = @($ds | Where-Object { $_.MucTieu -like "*lmstudio*" -or $_.MucTieu -like "*lm-studio*" })
+Can ($lm.Count -eq 2 -and -not ($lm | Where-Object { $_.MucTieu -notlike "*\models" -or $_.Duyet })) "LM Studio chi de xuat thu muc models, khong tick san"
+Can (@($ds | Where-Object { $_.MucTieu -like "*\.cache\thu-khac" }).Count -eq 1) "bo dem khac van duoc liet ke"
+foreach ($r in $ds) { $r.Duyet = if ($lm -contains $r) { "X" } else { "" } }
+$ds | Export-Csv $csv -NoTypeInformation -Encoding UTF8
+powershell -NoProfile -ExecutionPolicy Bypass -File "$b\lib\don.ps1" -File $csv | Out-Null
+foreach ($n in $nha) {
+  Can (-not (Test-Path "$n\models\hang")) "da xoa mo hinh trong $n"
+  Can (Test-Path "$n\conversations\1.json") "con nguyen cuoc tro chuyen trong $n"
+}
+Can (Test-Path "$env:USERPROFILE\.cache\thu-khac\a.bin") "muc khong tick con nguyen"
+Remove-Item $b, "$env:USERPROFILE\.lmstudio", "$env:USERPROFILE\.cache\lm-studio", "$env:USERPROFILE\.cache\thu-khac" -Recurse -Force

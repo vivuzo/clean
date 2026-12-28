@@ -1,2 +1,2 @@
 Ứng dụng đổi tên thành Vivuzo Clean, có biểu tượng mới.
-Chuyển địa chỉ cập nhật sang kho mới của Vivuzo.
+Dọn mô hình AI của LM Studio: chỉ xóa mô hình, giữ lại cuộc trò chuyện và cài đặt.
