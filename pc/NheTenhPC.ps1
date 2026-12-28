@@ -1,4 +1,4 @@
-﻿# Nhẹ Tênh PC - giao diện. Mở bằng "Nhe Tenh PC.bat". Tệp phải lưu UTF-8 có BOM.
+﻿# Vivuzo Clean PC - giao diện. Mở bằng "Nhe Tenh PC.bat". Tệp phải lưu UTF-8 có BOM.
 param([switch]$SelfTest, [string]$OutDir = "")
 Add-Type -AssemblyName PresentationFramework, PresentationCore, WindowsBase, System.Drawing
 $Root = $PSScriptRoot
@@ -271,13 +271,13 @@ function Settings-Xaml {
   "<StackPanel>" + (Dau (L "settings")) +
   (The ((Hang (L "look") (L "k$([math]::Max(0, [int]$Cfg.giaoDien))") (Nut "bDoiGiaoDien" (L "change") -le "0")) + (Hang (L "language") (Ten-Ngu $MaNgu) (Nut "bNgu" (L "change") -le "0")))) +
   (The ((Gat "bTuCapNhat" (Bo-So "auto_upd") ([bool]$Cfg.tuCapNhat)) + (Gat "bGuiLoi" (Bo-So "auto_rep") ([bool]$Cfg.guiLoi)))) +
-  (The (Hang "Nhẹ Tênh PC" (L "version" $Version) (Nut "bGioiThieu" (L "about") -le "0"))) + "</StackPanel>"
+  (The (Hang "Vivuzo Clean PC" (L "version" $Version) (Nut "bGioiThieu" (L "about") -le "0"))) + "</StackPanel>"
 }
 function About-Xaml {
   $k = Skin
   $d = { param($t) Txt $t 16 $k.phu -le "0,4,0,0" }
   "<StackPanel>" +
-  (The ("<StackPanel Orientation=""Horizontal""><Image Name=""logo"" Width=""72"" Height=""72"" Margin=""0,0,20,0""/><StackPanel VerticalAlignment=""Center"">" + (Txt "Nhẹ Tênh PC" 28 -Dam) + (Txt (L "version" $Version) 16 $k.phu) + "</StackPanel></StackPanel>")) +
+  (The ("<StackPanel Orientation=""Horizontal""><Image Name=""logo"" Width=""72"" Height=""72"" Margin=""0,0,20,0""/><StackPanel VerticalAlignment=""Center"">" + (Txt "Vivuzo Clean PC" 28 -Dam) + (Txt (L "version" $Version) 16 $k.phu) + "</StackPanel></StackPanel>")) +
   (The ((Txt (L "dev") 18 -Dam) + (& $d "Đặng Ngọc Sơn · sondn3105@gmail.com") + (& $d (L "dev_d")) + "<WrapPanel Margin=""0,12,0,0"">" + (Nut "bEmail" (L "mail") -le "0,0,8,8") + (Nut "bTrang" (L "site") -le "0,0,8,8") + (Nut "bGopY" (L "issues") -le "0,0,8,8") + "</WrapPanel>")) +
   (The ((Txt (L "source_d" "github.com/vivuzo/clean") 16 -Dam) + (& $d (L "sign_d")))) +
   (The ((Txt (L "admin") 18 -Dam) + (& $d (L "admin_d")) + (& $d (L "net_d")))) + "</StackPanel>"
@@ -303,7 +303,7 @@ function Undo-Xaml {
 # ---------- Cửa sổ ----------
 function New-Window {
   [xml]$x = @"
-<Window $NS Title="Nhẹ Tênh PC" Width="1080" Height="740" MinWidth="900" MinHeight="620" WindowStartupLocation="CenterScreen" UseLayoutRounding="True">
+<Window $NS Title="Vivuzo Clean PC" Width="1080" Height="740" MinWidth="900" MinHeight="620" WindowStartupLocation="CenterScreen" UseLayoutRounding="True">
   <Window.Resources>
     <Style x:Key="Nut" TargetType="Button">
       <Setter Property="Padding" Value="20,8"/><Setter Property="FontWeight" Value="Bold"/><Setter Property="Cursor" Value="Hand"/><Setter Property="BorderThickness" Value="2"/><Setter Property="FocusVisualStyle" Value="{x:Null}"/>
@@ -390,7 +390,7 @@ function Show-Menu([string]$t) {
     $b = ""
     foreach ($m in $MucMenu) { $b += "<Button Name=""m_$($m[0])"" DockPanel.Dock=""$(if ($m[0] -eq "settings") { "Bottom" } else { "Top" })"" Style=""{DynamicResource Menu}"" MinHeight=""$(Co 44)"" Margin=""0,0,0,4"" AutomationProperties.Name=""$(X (L $m[1]))""><DockPanel><TextBlock Text=""&#x$($m[2]);"" FontFamily=""Segoe MDL2 Assets"" FontSize=""$(Co 18)"" Foreground=""$($k.chu)"" VerticalAlignment=""Center"" Margin=""0,0,12,0""/>$(Txt (L $m[1]) 16)</DockPanel></Button>" }
     # "Cài đặt" nằm cuối nên phải khai báo trước phần còn lại
-    $Menu.Child = [Windows.Markup.XamlReader]::Parse("<Border $NS Background=""$($k.the)"" BorderBrush=""$(if ($k.vien) { $k.chu } else { $k.nhat })"" BorderThickness=""0,0,$([math]::Max(1, $k.vien)),0"" Padding=""12,24,12,16"" Width=""$(Co 224)""><DockPanel LastChildFill=""False""><StackPanel DockPanel.Dock=""Top"" Orientation=""Horizontal"" Margin=""10,0,0,20""><Image Name=""logoTren"" Width=""36"" Height=""36"" Margin=""0,0,12,0""/>$(Txt "Nhẹ Tênh" 20 -Dam)</StackPanel>$b</DockPanel></Border>")
+    $Menu.Child = [Windows.Markup.XamlReader]::Parse("<Border $NS Background=""$($k.the)"" BorderBrush=""$(if ($k.vien) { $k.chu } else { $k.nhat })"" BorderThickness=""0,0,$([math]::Max(1, $k.vien)),0"" Padding=""12,24,12,16"" Width=""$(Co 224)""><DockPanel LastChildFill=""False""><StackPanel DockPanel.Dock=""Top"" Orientation=""Horizontal"" Margin=""10,0,0,20""><Image Name=""logoTren"" Width=""36"" Height=""36"" Margin=""0,0,12,0""/>$(Txt "Vivuzo Clean" 20 -Dam)</StackPanel>$b</DockPanel></Border>")
     if ($Logo) { [Windows.LogicalTreeHelper]::FindLogicalNode($Menu.Child, "logoTren").Source = $Logo }
     foreach ($m in $MucMenu) { $ten = $m[0]; [Windows.LogicalTreeHelper]::FindLogicalNode($Menu.Child, "m_$ten").Add_Click({ try { Go-Toi $ten } catch { Write-Loi "menu-$ten" $_; Bao (L "err" $_.Exception.Message) } }.GetNewClosure()) }
   }
@@ -419,8 +419,8 @@ try { $Logo = [Windows.Media.Imaging.BitmapFrame]::Create([Uri](Join-Path $Root 
 $script:Job = $null
 
 # Mọi hộp thoại đi qua hai hàm này
-function Bao([string]$m) { [void][Windows.MessageBox]::Show($m, "Nhẹ Tênh PC") }
-function Hoi([string]$m) { [Windows.MessageBox]::Show($m, "Nhẹ Tênh PC", "YesNo", "Question") -eq "Yes" }
+function Bao([string]$m) { [void][Windows.MessageBox]::Show($m, "Vivuzo Clean PC") }
+function Hoi([string]$m) { [Windows.MessageBox]::Show($m, "Vivuzo Clean PC", "YesNo", "Question") -eq "Yes" }
 
 function El([string]$n) { [Windows.LogicalTreeHelper]::FindLogicalNode($Khung.Child, $n) }
 function On([string]$n, [scriptblock]$act) {

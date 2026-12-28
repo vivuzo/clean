@@ -6,7 +6,7 @@ Giúp máy tính Windows và điện thoại Android cũ chạy nhẹ hơn. Mi�
 
 **[Tải về](../../releases)** · **[Hướng dẫn sử dụng](HUONG-DAN.md)** · [Báo lỗi](../../issues) · [Bảo mật](SECURITY.md)
 
-> Vivuzo Clean là tên mới của **Nhẹ Tênh**. Trong ứng dụng và tên tệp tải về hiện vẫn ghi "Nhẹ Tênh".
+> Vivuzo Clean là tên mới của **Nhẹ Tênh**. Trong ứng dụng ghi "Vivuzo Clean" từ bản PC 2.1.2 và Mobile 0.4.2; tên tệp tải về vẫn là NheTenh.
 
 ## Chọn bản phù hợp
 

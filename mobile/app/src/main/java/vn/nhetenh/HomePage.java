@@ -66,7 +66,7 @@ public class HomePage extends ScrollView implements Page {
     private void header(String button, int screen) {
         LinearLayout h = Ui.row(a);
         h.setPadding(Ui.dp(a, 18), Ui.dp(a, 14), Ui.dp(a, 14), Ui.dp(a, 4));
-        TextView t = Ui.text(a, "Nhẹ Tênh", 20, true, Skin.cur.ink);
+        TextView t = Ui.text(a, "Vivuzo Clean", 20, true, Skin.cur.ink);
         t.setMaxLines(1);
         t.setEllipsize(android.text.TextUtils.TruncateAt.END);
         h.addView(t, Ui.weight(1f));

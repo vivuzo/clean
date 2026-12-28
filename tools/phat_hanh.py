@@ -20,7 +20,7 @@ for name, art in (("mobile", "ra/NheTenh.apk"), ("pc", "ra/NheTenhPC.zip")):
     notes = pathlib.Path(name, "GHI-CHU.txt").read_text(encoding="utf-8").strip()
     sha = hashlib.sha256(f.read_bytes()).hexdigest()
     tag = f"{name}-v{ver}"
-    run("gh", "release", "create", tag, str(f), "--title", f"Nhẹ Tênh {'PC' if name == 'pc' else 'Mobile'} {ver}", "--notes", f"{notes}\n\nSHA-256 `{f.name}`: `{sha}`", "--target", os.environ["GITHUB_SHA"])
+    run("gh", "release", "create", tag, str(f), "--title", f"Vivuzo Clean {'PC' if name == 'pc' else 'Mobile'} {ver}", "--notes", f"{notes}\n\nSHA-256 `{f.name}`: `{sha}`", "--target", os.environ["GITHUB_SHA"])
     info[name].update(version=ver, url=f"https://github.com/{REPO}/releases/download/{tag}/{f.name}",
                       sha256=sha, notes=notes)
     if name == "mobile":

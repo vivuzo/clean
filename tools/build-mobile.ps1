@@ -1,4 +1,4 @@
-﻿# Build Nhẹ Tênh Mobile trên máy Windows bằng JDK/SDK trong thư mục toolchain (bên cạnh thư mục dự án).
+﻿# Build Vivuzo Clean Mobile trên máy Windows bằng JDK/SDK trong thư mục toolchain (bên cạnh thư mục dự án).
 param([switch]$CaiVaoMay)
 $Dev = Split-Path -Parent $PSScriptRoot
 $Tools = Join-Path (Split-Path -Parent $Dev) "toolchain"

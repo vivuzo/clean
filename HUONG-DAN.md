@@ -1,6 +1,6 @@
 # Hướng dẫn sử dụng Vivuzo Clean
 
-Áp dụng cho bản PC từ 2.1.1 và bản Mobile từ 0.4.1. Trong ứng dụng, tên hiển thị hiện vẫn là "Nhẹ Tênh".
+Áp dụng cho bản PC từ 2.1.1 và bản Mobile từ 0.4.1.
 
 **Mục lục**
 - [Trước khi bắt đầu](#trước-khi-bắt-đầu)
@@ -26,7 +26,7 @@
 4. Nếu Windows cảnh báo tệp tải từ Internet, hãy kiểm tra lại nguồn tải. Đúng nguồn chính thức thì chọn chạy tiếp.
 5. Khi Windows hỏi quyền Quản trị cho Windows PowerShell, bấm **Có**. Quyền này cần để dọn tệp tạm của Windows, gỡ ứng dụng và tắt mục khởi động.
 
-Ứng dụng tự chép vào `C:\Program Files\NheTenhPC` và tạo lối tắt **Nhe Tenh PC** trên màn hình nền. Từ lần sau, mở bằng lối tắt này. Có thể xóa tệp ZIP và thư mục đã giải nén.
+Ứng dụng tự chép vào `C:\Program Files\NheTenhPC` và tạo lối tắt **Vivuzo Clean PC** trên màn hình nền. Từ lần sau, mở bằng lối tắt này. Có thể xóa tệp ZIP và thư mục đã giải nén.
 
 ### 1.2. Lần mở đầu
 1. **Chọn giao diện.** Người lớn tuổi nên chọn **Chữ to**. Muốn đổi ngôn ngữ, bấm nút **Language** ở góc trên.
@@ -175,7 +175,7 @@ Bản cập nhật chỉ được cài khi đúng chữ ký của nhà phát tri
 
 ### 1.10. Gỡ Vivuzo Clean
 1. Vào **Hoàn tác** và trả lại các thay đổi không muốn giữ. **Làm bước này trước**, vì dữ liệu hoàn tác bị xóa cùng ứng dụng.
-2. Mở **Cài đặt Windows > Ứng dụng**, tìm **Nhẹ Tênh PC**, chọn **Gỡ cài đặt**.
+2. Mở **Cài đặt Windows > Ứng dụng**, tìm **Vivuzo Clean PC**, chọn **Gỡ cài đặt**.
 
 ---
 
@@ -225,10 +225,10 @@ Nên giữ nguyên ứng dụng ngân hàng, ví điện tử, xác thực và V
 
 ### 2.4. Tìm ứng dụng lâu không dùng
 1. Vào **Cài đặt > Tìm app lâu không dùng**, bấm **Mở Cài đặt**.
-2. Chọn **Nhẹ Tênh**, bật quyền rồi quay lại.
+2. Chọn **Vivuzo Clean**, bật quyền rồi quay lại.
 3. Mở **Tối ưu**, xem nhóm **Ít dùng**.
 
-Nếu máy báo cài đặt bị hạn chế: mở **Thông tin ứng dụng** của Nhẹ Tênh, bấm dấu ba chấm ở góc trên, chọn cho phép cài đặt bị hạn chế, rồi thử lại. Tên mục có thể khác tùy hãng máy.
+Nếu máy báo cài đặt bị hạn chế: mở **Thông tin ứng dụng** của Vivuzo Clean, bấm dấu ba chấm ở góc trên, chọn cho phép cài đặt bị hạn chế, rồi thử lại. Tên mục có thể khác tùy hãng máy.
 
 ### 2.5. Thiết lập chế độ Tự động
 Vào **Cài đặt > Giao diện**, bấm **Chế độ: …** và chọn **Tự động**. Sau đó làm theo thẻ **Thiết lập chế độ Tự động**:
@@ -242,7 +242,7 @@ Vào **Cài đặt > Giao diện**, bấm **Chế độ: …** và chọn **Tự
    - *Android 7 đến 10:*
      1. Bấm 7 lần vào **Số bản dựng**, rồi bật **Gỡ lỗi USB**.
      2. Cắm vào máy tính có ADB, chạy lệnh hiện trong Shizuku.
-3. **Cho phép Nhẹ Tênh:** bấm **Cho phép** và xác nhận.
+3. **Cho phép Vivuzo Clean:** bấm **Cho phép** và xác nhận.
 
 **Mỗi lần khởi động lại điện thoại, phải khởi động lại Shizuku.** Khi Shizuku chưa chạy, ứng dụng ghi "Tự động (chưa xong)" và tạm chuyển sang làm từng bước.
 
@@ -263,7 +263,7 @@ Vào **Cài đặt > Giao diện**, bấm **Chế độ: …** và chọn **Tự
 - **Hiệu ứng tự chỉnh:** trong **Tùy chọn nhà phát triển**, đặt lại 3 mục tỷ lệ hoạt ảnh về **1x**.
 
 ### 2.8. Cập nhật
-Vào **Cài đặt > Cập nhật và báo lỗi**, bấm **Kiểm tra bản mới**. Có bản mới thì trang chủ hiện nút **Cập nhật ngay**. Lần đầu cập nhật, Android yêu cầu bật **Cho phép từ nguồn này** cho Nhẹ Tênh.
+Vào **Cài đặt > Cập nhật và báo lỗi**, bấm **Kiểm tra bản mới**. Có bản mới thì trang chủ hiện nút **Cập nhật ngay**. Lần đầu cập nhật, Android yêu cầu bật **Cho phép từ nguồn này** cho Vivuzo Clean.
 
 Khi bật **Tự cập nhật**, ứng dụng tải sẵn bản mới lúc có Wi-Fi không giới hạn dung lượng. Từ Android 12, bản mới có thể tự cài khi bạn rời ứng dụng. Không cần gỡ bản cũ trước khi cập nhật.
 
