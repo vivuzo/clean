@@ -308,7 +308,7 @@ Không cần dọn hằng ngày. Nên quét khi ổ đĩa gần đầy hoặc m�
 ---
 
 ## Phần 4. Báo lỗi và góp ý
-Gửi tại trang [Issues](../../issues) hoặc email sondn3105@gmail.com, kèm:
+Gửi tại trang [Issues](../../issues) hoặc email support@vivuzo.com, kèm:
 - Đời máy, phiên bản Windows hoặc Android.
 - Phiên bản ứng dụng, xem trong **Cài đặt**.
 - Các bước dẫn đến lỗi và ảnh chụp màn hình.

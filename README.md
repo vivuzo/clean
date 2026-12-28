@@ -55,7 +55,7 @@ Lần mở đầu, ứng dụng hỏi bạn có đồng ý tự gửi báo lỗi
 Ứng dụng kết nối GitHub để kiểm tra bản mới. Có thể tắt tự cập nhật trong **Cài đặt**. Khi tắt, bản PC không kiểm tra nữa; bản Mobile vẫn kiểm tra nhưng không tự tải hay cài.
 
 ## Nhà phát triển
-Vivuzo Clean do **Đặng Ngọc Sơn**, nhà phát triển cá nhân tại Việt Nam, xây dựng. Liên hệ: sondn3105@gmail.com. Đây là dự án cá nhân, không thuộc hãng điện thoại, Microsoft hay công ty nào.
+Vivuzo Clean do **Vivuzo Team** xây dựng. Liên hệ: support@vivuzo.com. Đây là dự án cá nhân, không thuộc hãng điện thoại, Microsoft hay công ty nào.
 
 Nơi tải chính thức duy nhất là trang [Releases](../../releases) của kho này. Cách nhận biết bản giả: xem [SECURITY.md](SECURITY.md).
 

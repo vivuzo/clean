@@ -48,7 +48,7 @@ public class HomePage extends ScrollView implements Page {
             case Skin.KHOI_MAU: khoiMau(); break;
             default: phieuKham();
         }
-        TextView by = Ui.text(a, L.s("by", "Đặng Ngọc Sơn") + " · " + L.s("about"), 13, false, Skin.cur.muted);
+        TextView by = Ui.text(a, L.s("by", "Vivuzo Team") + " · " + L.s("about"), 13, false, Skin.cur.muted);
         by.setGravity(Gravity.CENTER);
         by.setPadding(Ui.dp(a, 14), Ui.dp(a, 16), Ui.dp(a, 14), Ui.dp(a, 16));
         by.setOnClickListener(go(MainActivity.ABOUT));
