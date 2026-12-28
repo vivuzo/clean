@@ -17,7 +17,7 @@ Can (-not (Test-ChuKy "$t\goi.bin" $sig "$t\thu.cer")) "goi bi sua bi tu choi"
 $mo = "$PSScriptRoot\..\pc\lib\mo.ps1"; $d = "$env:ProgramFiles\NheTenhPC"
 powershell -NoProfile -ExecutionPolicy Bypass -File $mo -ChiCai
 Can (Test-Path "$d\lib\nhetenh.cer") "da cai vao Program Files"
-Can (@(Get-ChildItem ([Environment]::GetFolderPath("CommonDesktopDirectory")) -Filter "Nh*PC.lnk").Count -eq 1) "co loi tat tren Desktop"
+Can (@(Get-ChildItem ([Environment]::GetFolderPath("CommonDesktopDirectory")) -Filter "Vivuzo Clean PC.lnk").Count -eq 1) "co loi tat tren Desktop"
 $acl = (Get-Acl "$d\NheTenhPC.ps1").Access | Where-Object { $_.IdentityReference -match "Users$" -and $_.FileSystemRights -match "Write|Modify|FullControl" }
 Can (-not $acl) "nguoi dung thuong khong sua duoc ma"
 powershell -NoProfile -ExecutionPolicy Bypass -File "$d\lib\mo.ps1" -GoBo
