@@ -1,17 +1,17 @@
 {
   "logUrl": "https://script.google.com/macros/s/AKfycbxE-2qDVas6eu8iHTlyFi0ml-pt7n71eAmn0CQh4GcvZh9jgRSWpcyicfT5fb5f5EBoyg/exec",
   "mobile": {
-    "version": "0.4.0",
-    "code": 400,
-    "url": "https://github.com/vivuzo/clean/releases/download/mobile-v0.4.0/NheTenh.apk",
-    "sha256": "9691b8d63b7edd20e7fe3e845420db5ac99ba62b74f873b3807de6159cec363d",
-    "notes": "Có 13 ngôn ngữ. Trang xem app tốn RAM kèm biểu tượng. Cửa sổ báo tiến trình khi app đang xử lý. Câu chữ gọn hơn."
+    "version": "0.4.1",
+    "code": 401,
+    "url": "https://github.com/vivuzo/clean/releases/download/mobile-v0.4.1/NheTenh.apk",
+    "sha256": "e31b652bad33876c8d66c137fde805011ab6492f8bec3983dae635656aa504b7",
+    "notes": "Chuyển địa chỉ cập nhật sang kho mới của Vivuzo."
   },
   "pc": {
-    "version": "2.1.0",
-    "url": "https://github.com/vivuzo/clean/releases/download/pc-v2.1.0/NheTenhPC.zip",
-    "sha256": "2dc56e1a9ded556ab9912f1f5e59493ed32a3f723fb68e5f1951ec350b418b27",
-    "notes": "Giao diện mới với menu bên trái. Thêm 35 thiết lập tăng tốc và riêng tư, xem app tốn RAM, quản lý khởi động cùng Windows, điểm khôi phục.",
-    "sig": "iIb8y+kyF21EejmuPe+jFpJXwwYbMYJrynCsN8O7AtJOZOzL++1IhqwbDs8f0f90jBDbRFpPRU60e6aQT0T/KjcOlldDsMj1wWWlIz/tssA1Ynp0kyKED+nE1hYQxc7oI6zP+2gXXWEuSHcrH/9FREKpHdQg5HndeJVXmP4Dj9uIvqMy7oWah+bYcX9Bj8ca1Jrze8Jajkz3NPYIxjmJWNHYn7gEwyA16ANkJKdMJxL/UxZh5YqXMxKCaWEtFjUm6SdoapEa7HciLhcGJUszlqpykmAER3AQQnvmIhsG+B6q5Ez7kUBZzUwAjtAWV6duwNBfyzcoAf7D5ZMdim+xoZP7F/b13Nws8qozoMqccjRN9rBiUGmxOLwsQv4F4aSs0nzDhQ92WjZHw1DsObr7qcRsxHDeVVfOuGtT0sMHnq0AdnqDUALIUpHbR9DAFMCocyrM1a/71f+YaA6Xec0B+PhC7FavdSX9fYtcqmn4ckTokE9irewZFZRrAcPAJrv8fUv08X+a6Ri5Bvs9+i0Iitgh2oeUVnJf2BoUgt+4yL70L3GBK932DA1Xoh1SmitBAmWCdWRaQS5WGUY5gyFjnUh0lzOKlXpqGecIYlirkHL+peJMBRz1NkkYLJ/bM3VcrOW4Z7X2BPAHz5d757jR4gDmr/Eq+WUCfWhvC0iqp+k="
+    "version": "2.1.1",
+    "url": "https://github.com/vivuzo/clean/releases/download/pc-v2.1.1/NheTenhPC.zip",
+    "sha256": "b4310d5ca55f619b4f558be99e1e72a738ab8fdd75d5aa150b64e79e326da0ed",
+    "notes": "Chuyển địa chỉ cập nhật sang kho mới của Vivuzo.",
+    "sig": "q+gAsrlfH+1GfNvlRtpNSBjue6hBPp3K3fZRcPA0ldl/XBJICDSMyqtX8ukQ2P61Lp9hLoBCj2qV4T7VxP67PoxCbQFgYQqzUF/kNzPL4PlG2UzXo3OtuOpih6dOF3OW3pwQoeWrIRUCijeYCqxJNWc7JP37YgaVas7X9mEZ4292VlzGJQ5J/avEW9vQmANTqrqSCx3x3Er/goEfqGkVlMpo+xWaaTZltOnU6tbclP62SLibT9wJk6ERyNlGHbk1xT/hsgvivGm4mLdvNRCFsRC9UACvrYxqgwN5JX/KB5NxzRYu7EE5q20VSBtEWM+UpB2BGbpQq/VwkD0IyNwzHwXCYrKN+7WNo/fvJcJjidzFtlwb7Mwusw/zcr+VtzJdLcidpJLFD+qPG1kHCPPqK/57D7FJsyXkU1YToJxpq86XDLU/9cTXofGk7pijUwRRClabRicpLInLNU78Z2Jv7FUfYlwDjZFdCn0QUf+64hbJMIZqfOaYwOwCCkQeOJvqSl6lSUzbLG4cjXk1cWCLKvR2pxhu6ws20gXUp7sQ+g+kBrcoYCEclL4qA2L6F9S+TIXUnXILysPPL0OsGc93CG2h0a0/OxlqHtqKlqDJIB6EMdj6gWuKprJjR8PCcPMxXgrizr7e0Nwyj4V5AiOWRGXso+nB1VWhoF7H9JUUusk="
   }
 }
