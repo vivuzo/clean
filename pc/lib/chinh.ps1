@@ -25,7 +25,7 @@ function Remove-GiaTri([string]$k, [string]$ten) {
   $o.Close(); $o = Open-Khoa $k $true
   try { $o.DeleteValue($ten, $false) } finally { $o.Close() }
 }
-# Khóa cha cao nhất chưa tồn tại: khóa do Nhẹ Tênh tạo ra, trả lại thì dọn
+# Khóa cha cao nhất chưa tồn tại: khóa do Vivuzo Clean tạo ra, trả lại thì dọn
 function Get-KhoaMoi([string]$k) {
   $moi = ""
   while ($k.Length -gt 3) { $o = Open-Khoa $k; if ($o) { $o.Close(); break }; $moi = $k; $k = $k.Substring(0, $k.LastIndexOf("\")) }

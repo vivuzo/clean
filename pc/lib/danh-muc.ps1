@@ -1,5 +1,5 @@
 ﻿# Danh mục "Tăng tốc và riêng tư" và "Khởi động cùng Windows". Chỉ khai báo và đọc; chinh.ps1 mới ghi.
-# Mỗi mục tắt đi là trả về đúng giá trị trước khi Nhẹ Tênh chạm vào (lưu trong sao-luu\goc-windows.json).
+# Mỗi mục tắt đi là trả về đúng giá trị trước khi Vivuzo Clean chạm vào (lưu trong sao-luu\goc-windows.json).
 
 # Ứng dụng chạy bằng quyền Quản trị, có thể là tài khoản khác. Thiết lập cá nhân phải ghi cho người đang ngồi máy.
 function Get-SidNguoiDung {

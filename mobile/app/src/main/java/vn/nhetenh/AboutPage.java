@@ -36,7 +36,7 @@ public class AboutPage extends ScrollView implements Page {
         LinearLayout t = new LinearLayout(a);
         t.setOrientation(LinearLayout.VERTICAL);
         t.setPaddingRelative(Ui.dp(a, 14), 0, 0, 0);
-        t.addView(Ui.text(a, "Nhẹ Tênh Mobile", 20, true, Skin.cur.ink));
+        t.addView(Ui.text(a, "Vivuzo Clean Mobile", 20, true, Skin.cur.ink));
         t.addView(Ui.text(a, L.s("version", BuildConfig.VERSION_NAME), 14, false, Skin.cur.muted));
         r.addView(t, Ui.weight(1f));
         c.addView(r);
@@ -49,7 +49,7 @@ public class AboutPage extends ScrollView implements Page {
         c = card(L.s("dev"));
         body(c, "Đặng Ngọc Sơn · sondn3105@gmail.com");
         body(c, L.s("dev_d"));
-        c.addView(Ui.button(a, L.s("mail"), v -> web("mailto:sondn3105@gmail.com?subject=" + Uri.encode("Nhẹ Tênh Mobile " + BuildConfig.VERSION_NAME))));
+        c.addView(Ui.button(a, L.s("mail"), v -> web("mailto:sondn3105@gmail.com?subject=" + Uri.encode("Vivuzo Clean Mobile " + BuildConfig.VERSION_NAME))));
         c.addView(Ui.button(a, L.s("site"), v -> web(HOME)));
         c.addView(Ui.button(a, L.s("issues"), v -> web(HOME + "/issues")));
 
