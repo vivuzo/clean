@@ -24,6 +24,7 @@ Move-Item (Join-Path $may "Vivuzo Clean PC.lnk") (Join-Path $may "Nhe Tenh PC.ln
 powershell -NoProfile -ExecutionPolicy Bypass -File "$d\lib\mo.ps1" -ChiCai
 Can (Test-Path (Join-Path $may "Vivuzo Clean PC.lnk")) "ban cap nhat tao loi tat ten moi"
 Can (-not (Test-Path (Join-Path $may "Nhe Tenh PC.lnk"))) "ban cap nhat xoa loi tat ten cu"
+Can ((Get-ItemProperty "HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\NheTenhPC").DisplayName -eq "Vivuzo Clean PC") "ten trong Settings la ten moi"
 $acl = (Get-Acl "$d\NheTenhPC.ps1").Access | Where-Object { $_.IdentityReference -match "Users$" -and $_.FileSystemRights -match "Write|Modify|FullControl" }
 Can (-not $acl) "nguoi dung thuong khong sua duoc ma"
 powershell -NoProfile -ExecutionPolicy Bypass -File "$d\lib\mo.ps1" -GoBo
