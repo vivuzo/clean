@@ -26,7 +26,7 @@ import java.util.concurrent.Executors;
  * nên bản giả mạo không thể ghi đè được.
  */
 final class Updater {
-    static final String REPO = "future-edu-vn/nhe-tenh";
+    static final String REPO = "vivuzo/clean";
     private static final String INFO = "https://raw.githubusercontent.com/" + REPO + "/main/version.json";
     private static final String ALLOWED = "https://github.com/" + REPO + "/releases/download/";
     private static final long EVERY = 12L * 3600 * 1000;

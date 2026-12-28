@@ -11,7 +11,7 @@ if (-not (Test-Path $jks)) { Write-Host "Chưa tạo được khóa." -Foregroun
 [IO.File]::WriteAllText((Join-Path $K "mat-khau.txt"), $pw)
 [IO.File]::WriteAllText((Join-Path $K "NT_KEYSTORE_B64.txt"), [Convert]::ToBase64String([IO.File]::ReadAllBytes($jks)))
 Write-Host "XONG. Thư mục 'khoa' vừa tạo: hãy chép ra USB hoặc ổ đĩa riêng, KHÔNG gửi cho ai." -ForegroundColor Green
-Write-Host "Dán vào GitHub > kho nhe-tenh > Settings > Secrets and variables > Actions:"
+Write-Host "Dán vào GitHub > kho clean > Settings > Secrets and variables > Actions:"
 Write-Host "  NT_KEYSTORE_B64  = nội dung tệp NT_KEYSTORE_B64.txt"
 Write-Host "  NT_KEYSTORE_PASS = nội dung tệp mat-khau.txt"
 Start-Process explorer.exe $K
