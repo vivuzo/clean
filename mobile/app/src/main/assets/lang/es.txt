@@ -163,6 +163,7 @@ r_ram=RAM en uso: {0}% → {1}%
 r_cache=Liberado: {0}
 r_clean=La caché ya está limpia
 r_ok=Completado: {0}
+r_partial=Sin completar: {0}. Cambios parciales. Revisa Deshacer.
 r_fail=Sin completar: {0}
 dev=Desarrollador
 dev_d=Proyecto personal, gratis y sin anuncios.

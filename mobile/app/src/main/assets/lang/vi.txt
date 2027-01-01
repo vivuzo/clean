@@ -163,6 +163,7 @@ r_ram=RAM đang dùng: {0}% → {1}%
 r_cache=Đã giải phóng {0}
 r_clean=Bộ nhớ đệm đã sạch
 r_ok=Thành công: {0}
+r_partial=Chưa hoàn tất: {0}. Đã thay đổi một phần. Xem mục Hoàn tác.
 r_fail=Chưa làm được: {0}
 dev=Nhà phát triển
 dev_d=Dự án cá nhân, miễn phí, không quảng cáo.

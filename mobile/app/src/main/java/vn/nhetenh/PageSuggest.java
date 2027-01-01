@@ -148,8 +148,8 @@ public class PageSuggest extends LinearLayout implements Page {
                 .setNegativeButton(L.s("cancel"), null)
                 .setPositiveButton(L.s("apply"), (d, w) -> {
                     Busy b = Busy.show((MainActivity) c, L.s("p_apply", 0, sel.size()));
-                    Actions.applyAsync(c, sel, (i, name) -> b.step(L.s("p_apply", i, sel.size()), name, i, sel.size()), (ok, fail) -> {
-                        b.done(L.s("r_ok", ok), fail > 0 ? L.s("r_fail", fail) : "");
+                    Actions.applyAsync(c, sel, (i, name) -> b.step(L.s("p_apply", i, sel.size()), name, i, sel.size()), (ok, fail, partial) -> {
+                        b.done(L.s("r_ok", ok), partial ? L.s("r_partial", fail) : fail > 0 ? L.s("r_fail", fail) : "");
                         loading = false;
                         refresh();
                     });

@@ -163,6 +163,7 @@ r_ram=RAM terpakai: {0}% → {1}%
 r_cache=Dikosongkan: {0}
 r_clean=Cache sudah bersih
 r_ok=Berhasil: {0}
+r_partial=Belum selesai: {0}. Perubahan sebagian. Lihat Urungkan.
 r_fail=Belum berhasil: {0}
 dev=Pengembang
 dev_d=Proyek pribadi, gratis, tanpa iklan.
