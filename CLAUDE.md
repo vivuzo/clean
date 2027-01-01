@@ -1,5 +1,7 @@
 # Nhẹ Tênh: chỉ dẫn cho agent
 
+Xem [AGENTS.md](AGENTS.md) để phân công, bàn giao và soát chéo với Codex.
+
 Tối ưu máy cũ. Android trong `mobile/` (Java), Windows trong `pc/` (PowerShell, WPF). 13 ngôn ngữ.
 
 ## Kiểm thử
