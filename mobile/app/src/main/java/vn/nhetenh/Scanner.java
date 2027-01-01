@@ -145,11 +145,17 @@ public final class Scanner {
     }
 
     static float animScale(Context ctx, String key) {
+        float value = readAnimScale(ctx, key);
+        return Float.isNaN(value) ? 1f : value;
+    }
+
+    // Không dùng giá trị phỏng đoán làm dữ liệu hoàn tác khi không đọc được cài đặt.
+    static float readAnimScale(Context ctx, String key) {
         try {
             String v = Settings.Global.getString(ctx.getContentResolver(), key);
             return v == null ? 1f : Float.parseFloat(v);
         } catch (Throwable t) {
-            return 1f;
+            return Float.NaN;
         }
     }
 }

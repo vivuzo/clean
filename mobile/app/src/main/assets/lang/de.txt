@@ -163,6 +163,7 @@ r_ram=RAM belegt: {0} % → {1} %
 r_cache=Freigegeben: {0}
 r_clean=Der Cache ist bereits leer
 r_ok=Erledigt: {0}
+r_partial=Unvollständig: {0}. Teilweise angewendet. Siehe Rückgängig.
 r_fail=Nicht erledigt: {0}
 dev=Entwickler
 dev_d=Privates Projekt, kostenlos und ohne Werbung.

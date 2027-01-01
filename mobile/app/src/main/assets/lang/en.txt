@@ -163,6 +163,7 @@ r_ram=RAM in use: {0}% → {1}%
 r_cache=Freed {0}
 r_clean=The cache is already clean
 r_ok=Completed: {0}
+r_partial=Incomplete: {0}. Partially applied. Check Undo.
 r_fail=Not completed: {0}
 dev=Developer
 dev_d=A personal project. Free, no ads.
